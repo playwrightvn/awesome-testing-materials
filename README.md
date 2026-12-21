@@ -57,6 +57,7 @@
 ### Cộng đồng trên thế giới
 ## Repo luyện tập 
 1. [Playwright practice](https://github.com/playwrightvn/pw-discovery)
+2. [GoodDeal](https://delta-qa.com/playground/) - Cửa hàng demo miễn phí để luyện tự động hóa E2E, kèm test mẫu Playwright: [gooddeal-practice-tests](https://github.com/delta-qa-com/gooddeal-practice-tests)
 
 # Topic chia theo level
 ## Level beginner
